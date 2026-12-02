@@ -114,9 +114,7 @@ def build_channel_graph(channels):
     A bipolar channel "X-Y" is placed at the midpoint of electrodes X and Y. Edge
     weight = 1 / distance; weights below the matrix mean are dropped; each self-loop
     (and each pair of channels at the same position) gets the mean of its row; then
-    the matrix is normalised as D^-1/2 A D^-1/2. A channel that repeats an earlier
-    one in reverse (P7-T7 after T7-P7) carries the negated signal, so its row and
-    column change sign and the two channels add up instead of cancelling.
+    the matrix is normalised as D^-1/2 A D^-1/2.
     """
     import mne
 
